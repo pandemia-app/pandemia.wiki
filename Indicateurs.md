@@ -1,0 +1,20 @@
+**Pandemia** propose plusieurs fonctionnalités permettant de consulter son exposition à une pandémie en tenant compte des facteurs suivants :
+1. les facteurs globaux :
+    * probabilité de transmission du virus
+    * durée d'incubation du virus
+    * degré d'infection de la zone
+    * affluence des lieux visités
+
+2. les facteurs individuels :
+    * durée de visite des lieux
+    * degré de mobilité du citoyen
+
+# Indicateur d'exposition
+Cet indicateur permet d'évaluer l'exposition de l'utilisateur à la pandémie:
+* Plus il est faible et plus l'utilisateur peut s'estimer protégé
+* Plus il est élevé et plus l'utilisateur peut s'estimer exposé
+
+# Indicateur de diffusion
+Cet indicateur permet d'évaluer dans quelle mesure l'utilisateur peut contribuer à propager la pandémie:
+* Plus il est faible et moins l'utilisateur contribue à propager l'épidémie
+* Plus il est élevé et plus l'utilisateur contribue à propager l'épidémie
