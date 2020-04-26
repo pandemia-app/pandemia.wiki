@@ -20,6 +20,10 @@ Pour estimer cet indicateur, on construit un vecteur journalier composé de `H` 
 On agrège ensuite les `X` vecteurs des `X` derniers jours et on calcule la moyenne harmonique sur l'ensemble des valeurs observées (à tester).
 Cet indicateur individuel est ensuite pondéré par le degré d'infection de la zone et la probabilité de transmission du virus pour estimer la probabilité d'exposition au virus à l'instant _t_.
 
+On utilise ensuite un moteur de règles floues pour estimer l'indicateur d'exposition:
+- Si l'affluence est faible alors l'indicateur d'exposition est faible
+- Si l'affluence est élevée et que la zone est exposée alors l'indicateur d'exposition est élevé.
+
 **ATTENTION**: Cet indicateur est une probabilité d'exposition au virus, il ne constitue en aucun cas un test de dépistage mais sa valeur peut contribuer à identifier la nécessité de s'en procurer un.
 
 # Indicateur de diffusion
